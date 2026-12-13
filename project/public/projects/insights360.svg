@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" role="img" aria-label="Business Insights 360 — Power BI executive dashboard">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060D22"/>
+      <stop offset="0.55" stop-color="#0A1836"/>
+      <stop offset="1" stop-color="#04081A"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="0.62" cy="0.45" r="0.65">
+      <stop offset="0" stop-color="#1D4ED8" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#1D4ED8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#22D3EE" stroke-opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="300" fill="url(#bg)"/>
+  <rect width="800" height="300" fill="url(#grid)"/>
+  <rect width="800" height="300" fill="url(#aura)"/>
+
+  <g stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5" fill="none">
+    <path d="M30 250 L145 205 L260 235 L375 178 L490 218 L610 162 L730 202 L785 178"/>
+    <path d="M55 85 L175 125 L295 80 L415 122 L535 78 L655 118 L770 88"/>
+    <path d="M145 205 L175 125 M375 178 L415 122 M610 162 L655 118"/>
+  </g>
+  <g fill="#67E8F9" filter="url(#soft)">
+    <circle cx="30" cy="250" r="4"/><circle cx="145" cy="205" r="5"/><circle cx="260" cy="235" r="4"/>
+    <circle cx="375" cy="178" r="5"/><circle cx="490" cy="218" r="4"/><circle cx="610" cy="162" r="5"/>
+    <circle cx="730" cy="202" r="4"/><circle cx="55" cy="85" r="4"/><circle cx="175" cy="125" r="5"/>
+    <circle cx="295" cy="80" r="4"/><circle cx="415" cy="122" r="5"/><circle cx="655" cy="118" r="5"/>
+    <circle cx="770" cy="88" r="4"/>
+  </g>
+
+  <!-- dashboard panel -->
+  <g transform="translate(430 70)" filter="url(#soft)">
+    <rect width="300" height="170" rx="14" fill="#0B1126" fill-opacity="0.9" stroke="#22D3EE" stroke-opacity="0.6"/>
+    <rect x="0" y="0" width="300" height="30" rx="14" fill="#1D4ED8" fill-opacity="0.55"/>
+    <circle cx="18" cy="15" r="5" fill="#F87171"/><circle cx="36" cy="15" r="5" fill="#FDE68A"/><circle cx="54" cy="15" r="5" fill="#34D399"/>
+    <!-- bars -->
+    <g>
+      <rect x="24" y="112" width="22" height="36" rx="4" fill="#38BDF8"/>
+      <rect x="56" y="92" width="22" height="56" rx="4" fill="#818CF8"/>
+      <rect x="88" y="122" width="22" height="26" rx="4" fill="#22D3EE"/>
+      <rect x="120" y="78" width="22" height="70" rx="4" fill="#34D399"/>
+    </g>
+    <!-- line chart -->
+    <path d="M165 132 L192 108 L216 120 L242 88 L272 98" fill="none" stroke="#FDE68A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#FDE68A"><circle cx="165" cy="132" r="4"/><circle cx="192" cy="108" r="4"/><circle cx="216" cy="120" r="4"/><circle cx="242" cy="88" r="4"/><circle cx="272" cy="98" r="4"/></g>
+    <!-- KPI rows -->
+    <rect x="24" y="46" width="120" height="10" rx="5" fill="#67E8F9"/>
+    <rect x="24" y="64" width="80" height="8" rx="4" fill="#38BDF8" fill-opacity="0.6"/>
+  </g>
+
+  <!-- pie chart -->
+  <g transform="translate(300 195)" filter="url(#soft)">
+    <circle r="58" fill="#0B1126" stroke="#22D3EE" stroke-opacity="0.5" stroke-width="2"/>
+    <path d="M0 0 L0 -52 A52 52 0 0 1 45 26 Z" fill="#22D3EE"/>
+    <path d="M0 0 L45 26 A52 52 0 0 1 -30 42 Z" fill="#818CF8"/>
+    <path d="M0 0 L-30 42 A52 52 0 0 1 0 -52 Z" fill="#34D399" fill-opacity="0.85"/>
+    <circle r="20" fill="#0B1126"/>
+  </g>
+
+  <!-- KPI card -->
+  <g transform="translate(66 84)" filter="url(#soft)">
+    <rect width="150" height="72" rx="12" fill="#0B1126" fill-opacity="0.9" stroke="#818CF8" stroke-opacity="0.7"/>
+    <rect x="16" y="16" width="70" height="9" rx="4.5" fill="#818CF8"/>
+    <rect x="16" y="36" width="110" height="16" rx="6" fill="#67E8F9" fill-opacity="0.85"/>
+    <path d="M112 60 l10 -10 l10 10" fill="none" stroke="#34D399" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <rect width="800" height="300" fill="none" stroke="#22D3EE" stroke-opacity="0.25"/>
+</svg>

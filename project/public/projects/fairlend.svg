@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" role="img" aria-label="FairLend AI — explainable credit decisions">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060D22"/>
+      <stop offset="0.55" stop-color="#0A1836"/>
+      <stop offset="1" stop-color="#04081A"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="0.62" cy="0.45" r="0.65">
+      <stop offset="0" stop-color="#1D4ED8" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#1D4ED8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#22D3EE" stroke-opacity="0.07"/>
+    </pattern>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0EA5E9" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#1E3A8A" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="300" fill="url(#bg)"/>
+  <rect width="800" height="300" fill="url(#grid)"/>
+  <rect width="800" height="300" fill="url(#aura)"/>
+
+  <g stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5" fill="none">
+    <path d="M30 250 L140 195 L250 225 L360 165 L470 205 L590 145 L700 190 L780 150"/>
+    <path d="M60 80 L170 120 L280 75 L390 115 L500 70 L620 110 L750 70"/>
+    <path d="M140 195 L170 120 M360 165 L390 115 M590 145 L620 110"/>
+  </g>
+  <g fill="#67E8F9" filter="url(#soft)">
+    <circle cx="30" cy="250" r="4"/><circle cx="140" cy="195" r="5"/><circle cx="250" cy="225" r="4"/>
+    <circle cx="360" cy="165" r="5"/><circle cx="470" cy="205" r="4"/><circle cx="590" cy="145" r="5"/>
+    <circle cx="700" cy="190" r="4"/><circle cx="60" cy="80" r="4"/><circle cx="170" cy="120" r="5"/>
+    <circle cx="280" cy="75" r="4"/><circle cx="390" cy="115" r="5"/><circle cx="620" cy="110" r="5"/>
+    <circle cx="750" cy="70" r="4"/>
+  </g>
+
+  <!-- credit card -->
+  <g transform="translate(520 95) rotate(-8)" filter="url(#soft)">
+    <rect x="0" y="0" width="220" height="135" rx="16" fill="url(#card)" stroke="#67E8F9" stroke-opacity="0.7"/>
+    <rect x="0" y="30" width="220" height="22" fill="#0B1126" fill-opacity="0.55"/>
+    <rect x="20" y="72" width="46" height="34" rx="6" fill="#FDE68A" fill-opacity="0.9"/>
+    <rect x="20" y="115" width="120" height="8" rx="4" fill="#E0F2FE" fill-opacity="0.7"/>
+    <rect x="150" y="115" width="50" height="8" rx="4" fill="#E0F2fe" fill-opacity="0.5"/>
+  </g>
+  <!-- approval check -->
+  <g transform="translate(690 195)" filter="url(#soft)">
+    <circle r="34" fill="#0B1126" stroke="#34D399" stroke-width="3"/>
+    <path d="M-14 1 L-4 12 L16 -12" fill="none" stroke="#34D399" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- fairness bars -->
+  <g fill="#22D3EE" fill-opacity="0.85">
+    <rect x="60" y="180" width="18" height="60" rx="4"/>
+    <rect x="90" y="150" width="18" height="90" rx="4" fill="#818CF8"/>
+    <rect x="120" y="200" width="18" height="40" rx="4"/>
+  </g>
+  <rect width="800" height="300" fill="none" stroke="#22D3EE" stroke-opacity="0.25"/>
+</svg>

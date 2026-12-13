@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" role="img" aria-label="Finance and Supply Chain Analytics — SQL analytics">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060D22"/>
+      <stop offset="0.55" stop-color="#0A1836"/>
+      <stop offset="1" stop-color="#04081A"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="0.6" cy="0.45" r="0.65">
+      <stop offset="0" stop-color="#0891B2" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#0891B2" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#22D3EE" stroke-opacity="0.07"/>
+    </pattern>
+    <linearGradient id="cyl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0EA5E9"/>
+      <stop offset="1" stop-color="#1E3A8A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="300" fill="url(#bg)"/>
+  <rect width="800" height="300" fill="url(#grid)"/>
+  <rect width="800" height="300" fill="url(#aura)"/>
+
+  <g stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5" fill="none">
+    <path d="M30 250 L145 205 L260 235 L375 178 L490 218 L610 162 L730 202 L785 178"/>
+    <path d="M55 85 L175 125 L295 80 L415 122 L535 78 L655 118 L770 88"/>
+    <path d="M145 205 L175 125 M375 178 L415 122 M610 162 L655 118"/>
+  </g>
+  <g fill="#67E8F9" filter="url(#soft)">
+    <circle cx="30" cy="250" r="4"/><circle cx="145" cy="205" r="5"/><circle cx="260" cy="235" r="4"/>
+    <circle cx="375" cy="178" r="5"/><circle cx="490" cy="218" r="4"/><circle cx="610" cy="162" r="5"/>
+    <circle cx="730" cy="202" r="4"/><circle cx="55" cy="85" r="4"/><circle cx="175" cy="125" r="5"/>
+    <circle cx="295" cy="80" r="4"/><circle cx="415" cy="122" r="5"/><circle cx="655" cy="118" r="5"/>
+    <circle cx="770" cy="88" r="4"/>
+  </g>
+
+  <!-- database cylinder -->
+  <g transform="translate(70 82)" filter="url(#soft)">
+    <path d="M0 26 v104 c0 16 30 28 68 28 s68 -12 68 -28 v-104 z" fill="url(#cyl)" fill-opacity="0.9" stroke="#67E8F9" stroke-opacity="0.8"/>
+    <ellipse cx="68" cy="26" rx="68" ry="26" fill="#0EA5E9" fill-opacity="0.95" stroke="#E0F2FE" stroke-opacity="0.8"/>
+    <path d="M0 76 c0 16 30 28 68 28 s68 -12 68 -28" fill="none" stroke="#E0F2FE" stroke-opacity="0.45" stroke-width="2"/>
+  </g>
+
+  <!-- SQL query chip -->
+  <g transform="translate(78 74)" filter="url(#soft)">
+    <rect width="150" height="34" rx="10" fill="#0B1126" fill-opacity="0.9" stroke="#22D3EE" stroke-opacity="0.7"/>
+    <rect x="14" y="13" width="90" height="8" rx="4" fill="#67E8F9"/>
+    <circle cx="128" cy="17" r="7" fill="#34D399"/>
+  </g>
+
+  <!-- flow arrows to charts -->
+  <g stroke="#34D399" stroke-width="3" fill="none" stroke-dasharray="7 7" filter="url(#soft)">
+    <path d="M240 150 C310 130 350 130 410 120"/>
+  </g>
+  <path d="M410 120 l-16 -10 l4 18 z" fill="#34D399"/>
+
+  <!-- finance chart panel -->
+  <g transform="translate(420 76)" filter="url(#soft)">
+    <rect width="310" height="168" rx="14" fill="#0B1126" fill-opacity="0.9" stroke="#22D3EE" stroke-opacity="0.6"/>
+    <rect x="20" y="18" width="120" height="10" rx="5" fill="#67E8F9"/>
+    <path d="M24 130 L70 104 L112 116 L158 82 L204 96 L250 62 L288 74" fill="none" stroke="#FDE68A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#FDE68A"><circle cx="24" cy="130" r="4.5"/><circle cx="70" cy="104" r="4.5"/><circle cx="112" cy="116" r="4.5"/><circle cx="158" cy="82" r="4.5"/><circle cx="204" cy="96" r="4.5"/><circle cx="250" cy="62" r="4.5"/><circle cx="288" cy="74" r="4.5"/></g>
+    <g>
+      <rect x="24" y="146" width="46" height="6" rx="3" fill="#38BDF8" fill-opacity="0.7"/>
+      <rect x="86" y="146" width="70" height="6" rx="3" fill="#38BDF8" fill-opacity="0.5"/>
+      <rect x="172" y="146" width="54" height="6" rx="3" fill="#38BDF8" fill-opacity="0.4"/>
+    </g>
+  </g>
+
+  <!-- supply chain nodes -->
+  <g filter="url(#soft)" fill="#818CF8" stroke="#C7D2FE" stroke-width="2">
+    <rect x="596" y="234" width="34" height="34" rx="6"/>
+    <rect x="676" y="234" width="34" height="34" rx="6" fill="#22D3EE" stroke="#A5F3FC"/>
+    <rect x="756" y="234" width="34" height="34" rx="6"/>
+  </g>
+  <g stroke="#A5F3FC" stroke-width="2.5" fill="none" stroke-dasharray="5 6">
+    <path d="M630 251 h46 M710 251 h46"/>
+  </g>
+  <rect width="800" height="300" fill="none" stroke="#22D3EE" stroke-opacity="0.25"/>
+</svg>

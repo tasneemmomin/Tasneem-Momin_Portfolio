@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" role="img" aria-label="ChefMind AI — AI-powered cooking assistant">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060D22"/>
+      <stop offset="0.55" stop-color="#0A1836"/>
+      <stop offset="1" stop-color="#04081A"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="0.62" cy="0.45" r="0.65">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#22D3EE" stroke-opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="300" fill="url(#bg)"/>
+  <rect width="800" height="300" fill="url(#grid)"/>
+  <rect width="800" height="300" fill="url(#aura)"/>
+
+  <g stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5" fill="none">
+    <path d="M30 250 L140 205 L250 235 L360 180 L470 220 L590 165 L700 205 L780 170"/>
+    <path d="M60 85 L175 125 L290 80 L405 120 L520 78 L640 118 L760 85"/>
+    <path d="M140 205 L175 125 M360 180 L405 120 M590 165 L640 118"/>
+  </g>
+  <g fill="#67E8F9" filter="url(#soft)">
+    <circle cx="30" cy="250" r="4"/><circle cx="140" cy="205" r="5"/><circle cx="250" cy="235" r="4"/>
+    <circle cx="360" cy="180" r="5"/><circle cx="470" cy="220" r="4"/><circle cx="590" cy="165" r="5"/>
+    <circle cx="700" cy="205" r="4"/><circle cx="60" cy="85" r="4"/><circle cx="175" cy="125" r="5"/>
+    <circle cx="290" cy="80" r="4"/><circle cx="405" cy="120" r="5"/><circle cx="640" cy="118" r="5"/>
+    <circle cx="760" cy="85" r="4"/>
+  </g>
+
+  <!-- chef hat -->
+  <g transform="translate(575 78)" filter="url(#soft)">
+    <path d="M20 62 c-22 0 -36 -14 -36 -32 c0 -16 12 -28 28 -30 c4 -16 18 -26 36 -26 c16 0 30 9 35 23 c16 3 27 16 27 33 c0 18 -14 32 -36 32 z"
+          fill="#E0F2FE" fill-opacity="0.92" stroke="#67E8F9" stroke-opacity="0.8"/>
+    <rect x="14" y="62" width="88" height="22" rx="8" fill="#38BDF8" fill-opacity="0.9"/>
+    <path d="M30 62 v22 M50 62 v22 M70 62 v22" stroke="#0B1126" stroke-opacity="0.35" stroke-width="3"/>
+  </g>
+  <!-- chat bubbles -->
+  <g filter="url(#soft)">
+    <g transform="translate(70 148)">
+      <rect width="150" height="60" rx="14" fill="#0B1126" fill-opacity="0.85" stroke="#22D3EE" stroke-opacity="0.65"/>
+      <path d="M22 60 l0 22 l24 -22 z" fill="#0B1126"/>
+      <rect x="16" y="18" width="110" height="7" rx="3.5" fill="#67E8F9"/>
+      <rect x="16" y="34" width="76" height="7" rx="3.5" fill="#38BDF8" fill-opacity="0.6"/>
+    </g>
+    <g transform="translate(255 108)">
+      <rect width="150" height="56" rx="14" fill="#1D4ED8" fill-opacity="0.55" stroke="#818CF8" stroke-opacity="0.7"/>
+      <rect x="16" y="16" width="100" height="7" rx="3.5" fill="#E0F2FE"/>
+      <rect x="16" y="31" width="66" height="7" rx="3.5" fill="#C7D2FE" fill-opacity="0.8"/>
+    </g>
+  </g>
+  <!-- spark -->
+  <g transform="translate(470 92)" fill="#FDE68A" filter="url(#soft)">
+    <path d="M0 -18 L5 -5 L18 0 L5 5 L0 18 L-5 5 L-18 0 L-5 -5 z"/>
+  </g>
+  <rect width="800" height="300" fill="none" stroke="#22D3EE" stroke-opacity="0.25"/>
+</svg>

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" role="img" aria-label="Sales and Finance Analysis using Excel">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060D22"/>
+      <stop offset="0.55" stop-color="#0A1836"/>
+      <stop offset="1" stop-color="#04081A"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="0.6" cy="0.45" r="0.65">
+      <stop offset="0" stop-color="#059669" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#059669" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#22D3EE" stroke-opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="300" fill="url(#bg)"/>
+  <rect width="800" height="300" fill="url(#grid)"/>
+  <rect width="800" height="300" fill="url(#aura)"/>
+
+  <g stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5" fill="none">
+    <path d="M30 250 L145 205 L260 235 L375 178 L490 218 L610 162 L730 202 L785 178"/>
+    <path d="M55 85 L175 125 L295 80 L415 122 L535 78 L655 118 L770 88"/>
+    <path d="M145 205 L175 125 M375 178 L415 122 M610 162 L655 118"/>
+  </g>
+  <g fill="#67E8F9" filter="url(#soft)">
+    <circle cx="30" cy="250" r="4"/><circle cx="145" cy="205" r="5"/><circle cx="260" cy="235" r="4"/>
+    <circle cx="375" cy="178" r="5"/><circle cx="490" cy="218" r="4"/><circle cx="610" cy="162" r="5"/>
+    <circle cx="730" cy="202" r="4"/><circle cx="55" cy="85" r="4"/><circle cx="175" cy="125" r="5"/>
+    <circle cx="295" cy="80" r="4"/><circle cx="415" cy="122" r="5"/><circle cx="655" cy="118" r="5"/>
+    <circle cx="770" cy="88" r="4"/>
+  </g>
+
+  <!-- spreadsheet grid -->
+  <g transform="translate(64 84) rotate(-3)" filter="url(#soft)">
+    <rect width="240" height="164" rx="10" fill="#0B1126" fill-opacity="0.92" stroke="#34D399" stroke-opacity="0.7"/>
+    <rect width="240" height="30" rx="10" fill="#059669" fill-opacity="0.75"/>
+    <g stroke="#22D3EE" stroke-opacity="0.35">
+      <path d="M0 30 h240 M0 62 h240 M0 94 h240 M0 126 h240 M0 158 h240"/>
+      <path d="M48 0 v164 M96 0 v164 M144 0 v164 M192 0 v164"/>
+    </g>
+    <g fill="#67E8F9">
+      <rect x="8" y="8" width="26" height="12" rx="3" fill="#E0F2FE"/>
+      <rect x="56" y="38" width="30" height="12" rx="3" fill-opacity="0.8"/>
+      <rect x="104" y="38" width="30" height="12" rx="3" fill-opacity="0.55"/>
+      <rect x="152" y="70" width="30" height="12" rx="3" fill-opacity="0.8"/>
+      <rect x="200" y="70" width="30" height="12" rx="3" fill-opacity="0.4"/>
+      <rect x="56" y="102" width="30" height="12" rx="3" fill-opacity="0.55"/>
+      <rect x="104" y="134" width="30" height="12" rx="3" fill-opacity="0.7"/>
+    </g>
+    <rect x="8" y="134" width="30" height="12" rx="3" fill="#FDE68A" fill-opacity="0.9"/>
+  </g>
+
+  <!-- dashboard panel -->
+  <g transform="translate(420 74)" filter="url(#soft)">
+    <rect width="310" height="172" rx="14" fill="#0B1126" fill-opacity="0.92" stroke="#34D399" stroke-opacity="0.65"/>
+    <rect x="20" y="18" width="110" height="10" rx="5" fill="#34D399"/>
+    <g>
+      <rect x="24" y="118" width="26" height="36" rx="4" fill="#22D3EE"/>
+      <rect x="62" y="96" width="26" height="58" rx="4" fill="#38BDF8"/>
+      <rect x="100" y="128" width="26" height="26" rx="4" fill="#818CF8"/>
+      <rect x="138" y="84" width="26" height="70" rx="4" fill="#34D399"/>
+      <rect x="176" y="108" width="26" height="46" rx="4" fill="#FDE68A"/>
+    </g>
+    <path d="M222 140 L244 116 L266 126 L290 96" fill="none" stroke="#F472B6" stroke-width="3.5" stroke-linecap="round"/>
+    <g fill="#F472B6"><circle cx="222" cy="140" r="4"/><circle cx="244" cy="116" r="4"/><circle cx="266" cy="126" r="4"/><circle cx="290" cy="96" r="4"/></g>
+    <rect x="222" y="46" width="70" height="34" rx="8" fill="#1D4ED8" fill-opacity="0.55" stroke="#818CF8" stroke-opacity="0.7"/>
+    <rect x="232" y="58" width="50" height="10" rx="5" fill="#E0F2FE"/>
+  </g>
+
+  <!-- pivot slicer chips -->
+  <g filter="url(#soft)">
+    <rect x="330" y="228" width="86" height="30" rx="15" fill="#0B1126" fill-opacity="0.85" stroke="#22D3EE" stroke-opacity="0.7"/>
+    <rect x="430" y="228" width="86" height="30" rx="15" fill="#0B1126" fill-opacity="0.85" stroke="#818CF8" stroke-opacity="0.7"/>
+    <rect x="530" y="228" width="86" height="30" rx="15" fill="#0B1126" fill-opacity="0.85" stroke="#34D399" stroke-opacity="0.7"/>
+  </g>
+  <rect width="800" height="300" fill="none" stroke="#22D3EE" stroke-opacity="0.25"/>
+</svg>

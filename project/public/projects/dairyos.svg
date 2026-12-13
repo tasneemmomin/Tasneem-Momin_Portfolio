@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" role="img" aria-label="DairyOS Pro — real-time dairy order management">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060D22"/>
+      <stop offset="0.55" stop-color="#0A1836"/>
+      <stop offset="1" stop-color="#04081A"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="0.62" cy="0.45" r="0.65">
+      <stop offset="0" stop-color="#0EA5E9" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#22D3EE" stroke-opacity="0.07"/>
+    </pattern>
+    <linearGradient id="milk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E0F2FE"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="300" fill="url(#bg)"/>
+  <rect width="800" height="300" fill="url(#grid)"/>
+  <rect width="800" height="300" fill="url(#aura)"/>
+
+  <g stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5" fill="none">
+    <path d="M30 240 L150 200 L270 230 L390 175 L510 215 L630 160 L770 200"/>
+    <path d="M50 90 L180 130 L300 85 L420 125 L540 80 L660 120 L770 90"/>
+    <path d="M150 200 L180 130 M390 175 L420 125 M630 160 L660 120"/>
+  </g>
+  <g fill="#67E8F9" filter="url(#soft)">
+    <circle cx="30" cy="240" r="4"/><circle cx="150" cy="200" r="5"/><circle cx="270" cy="230" r="4"/>
+    <circle cx="390" cy="175" r="5"/><circle cx="510" cy="215" r="4"/><circle cx="630" cy="160" r="5"/>
+    <circle cx="770" cy="200" r="4"/><circle cx="50" cy="90" r="4"/><circle cx="180" cy="130" r="5"/>
+    <circle cx="300" cy="85" r="4"/><circle cx="420" cy="125" r="5"/><circle cx="660" cy="120" r="5"/>
+    <circle cx="770" cy="90" r="4"/>
+  </g>
+
+  <!-- milk bottle -->
+  <g transform="translate(560 80)" filter="url(#soft)">
+    <path d="M35 0 h50 v22 c0 10 14 16 14 34 v70 c0 14 -12 24 -26 24 h-26 c-14 0 -26 -10 -26 -24 v-70 c0 -18 14 -24 14 -34 z"
+          fill="url(#milk)" fill-opacity="0.92" stroke="#E0F2FE" stroke-opacity="0.8"/>
+    <rect x="26" y="86" width="68" height="34" rx="6" fill="#0B1126" fill-opacity="0.55"/>
+    <rect x="36" y="98" width="48" height="5" rx="2.5" fill="#67E8F9"/>
+    <rect x="36" y="108" width="32" height="5" rx="2.5" fill="#67E8F9" fill-opacity="0.7"/>
+  </g>
+  <!-- delivery route -->
+  <g stroke="#34D399" stroke-width="3" fill="none" stroke-dasharray="7 7" filter="url(#soft)">
+    <path d="M470 235 C540 265 640 255 720 220"/>
+  </g>
+  <g filter="url(#soft)">
+    <circle cx="470" cy="235" r="9" fill="#34D399"/>
+    <circle cx="720" cy="220" r="9" fill="#34D399"/>
+  </g>
+  <!-- live order chips -->
+  <g>
+    <rect x="70" y="170" width="150" height="46" rx="10" fill="#0B1126" fill-opacity="0.8" stroke="#22D3EE" stroke-opacity="0.6"/>
+    <rect x="86" y="184" width="86" height="7" rx="3.5" fill="#67E8F9"/>
+    <rect x="86" y="198" width="118" height="7" rx="3.5" fill="#38BDF8" fill-opacity="0.55"/>
+    <circle cx="204" cy="187" r="6" fill="#34D399"/>
+  </g>
+  <rect width="800" height="300" fill="none" stroke="#22D3EE" stroke-opacity="0.25"/>
+</svg>
